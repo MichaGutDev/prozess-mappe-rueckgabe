@@ -11,7 +11,7 @@ Spring nicht zurück und „verbessere" die Notizen. Fehler und Lücken gehören
 
 ---
 
-**Fall:** `...`
+**Fall:** `Die Rückfrage im Online-Shop(Gespräch G1 = Kundin - G2 = Kundenservice - G3 = Das Lager - G4 = Die Inhaberin )`
 
 **Der Fall in 3–5 Sätzen**
 
@@ -38,7 +38,46 @@ _Schreibe die Sätze nach den Rohnotizen oder zum Schluss, erst dann weißt du, 
 
 - Meine Rohnotizen:
 
-1. ...
+1. [G1] Rückgabe startet über ein Rückgabe-Formular im Shop.
+2. [G1] Kundin trägt ein: Bestellnummer, Artikel, Grund. (Grund = Freitext)
+3. [G1] Danach kommt „per Mail ein Etikett“.
+4. [G1] Kundin klebt Etikett aufs Paket, bringt es zur Post.
+5. [G1] Danach wartet sie auf das Geld. „Meistens ging das schnell.“
+6. [G1] Einmal Bestellnummer vertippt: Rückfrage, weiter erst nach ihrer Antwort. (Wartezustand)
+7. [G1] Frist: „Dreißig Tage“ (gesagt). Ab wann: weiss sie nicht. `unklar` 
+8. [G2] Rückgaben stehen im Shopsystem in einer Liste.
+9. [G2] Liest zuerst den Grund der Rückgabe. (Grund = Freitext)
+10. [G2] Wenn was kaputt angekommen ist, ist es keine Rückgabe sondern eine Reklamation -> geht an die Inhaberin, das läuft anders
+11. [G2] Sucht die Bestellung und schaut aufs Lieferdatum. 
+12. [G2] ist das Lieferdatum nicht länger als 30 Tage her wird beim Paketdienst eine Etikette erstellt und schickt es der Kundin.
+13. [G2] Wenn länger als 30 Tage her Rückfrage bei Inhaberin
+14. [G2] Passt die Bestellnummer zu keiner Bestellung schreibt nach (an wen: nicht gesagt) und die Rückgabe liegt bis Antwort gekommen. (Wartezustand) · „jede zehnte (gesagt)“ `unklar`: Wer fasst nach? → Service
+15. [G2] „Rund 80 im Monat“ (gesagt), „im Januar mehr“. Wie viel mehr: `unklar` → Service
+16. [G2] 5 min je Anmeldung (gesagt), 5 min je Rückfrage bei falscher Bestellnummer (gesagt)
+17. [G2] Lager meldet: Paket ist da. Service klickt im Shopsystem auf Erstatten und schreibt der Kundin (Freitext). 2 min (gesagt)
+18. [G2] „Etwa jedes zehnte Etikett wird nie benutzt“ (gesagt). Die Rückgabe bleibt offen. (Wartezustand)
+19. [G2] Freitags geht Service die Liste durch und schliesst solche „irgendwann“ von Hand. „Wann genau, dafür gibt es keine Regel.“ `unklar` → Inhaberin
+20. [G2] Zu zweit im Service, „die Rückgaben mache nur ich“. „Wenn ich Urlaub habe, bleiben sie liegen.“
+21. [G3] Paket auspacken, prüfen, „ob alles drin ist und unbenutzt“.
+22. [G3] Zurück ins Regal, im Shopsystem als eingegangen buchen. „Dann sieht der Service, dass er erstatten kann.“
+23. [G3] „60 bis 70 Pakete im Monat“ (gesagt). Passt ungefähr zu Nr. 15 und 18: 80 minus jedes zehnte Etikett = 72 (gerechnet)
+24. [G3] 4 min je Paket, „wenn nichts ist“ (gesagt)
+25. [G3] Benutzt oder beschädigt: legt es zur Seite und sagt dem Service Bescheid.
+26. [G3] Was danach passiert: „weiß ich nicht genau“. G2 sagt dazu nichts. `unklar` → Service
+27. [G3] Kommt „selten“ vor. Menge: `unklar` → Lager
+28. [G4] Rückgabe landet bei ihr, „wenn die 30 Tage um sind“.
+29. [G4] „Dreißig Tage ab Bestellung, so steht es auch auf der Seite.“ `Widerspruch` zu Nr. 12: G2 rechnet ab Lieferdatum → Inhaberin, Service
+30. [G4] Entscheidet, ob aus Kulanz trotzdem zurückgenommen wird. „Meistens sage ich ja, wenn es nicht viel zu spät ist.“ Wie viel ist „nicht viel“: `unklar` → Inhaberin
+31. [G4] Liest den Grund (Freitext) und schaut, ob die Kundin schon öfter bestellt hat.
+32. [G4] „Vielleicht zehn im Monat“ (geschätzt), „zwei, drei Minuten pro Fall“ (gesagt)
+33. [G4] Bei Nein: schreibt dem Service einen Satz, warum (Freitext). Service schreibt es der Kundin (Freitext).
+34. [G4] Bei Ja: was dann passiert, sagt niemand. `unklar` → Service
+35. [G4] „Kulanz entscheide nur ich.“
+36. [G4] Freelancer betreut den Shop. Schätzt 60 h für die Einrichtung und 20 h Wartung pro Jahr (geschätzt, vom Freelancer, über G4). Grund: „der Paketdienst, das Formular, die Regeln“ ändern sich.
+37. [nicht gefragt] Wie läuft eine Reklamation weiter? → Inhaberin
+38. [nicht gefragt] Wer vertritt das Lager? → Lager
+39. [nicht gefragt] Wer entscheidet über Kulanz, wenn die Inhaberin fehlt? → Inhaberin
+40. [nicht gefragt] Wie lange braucht die Kundin für eine Rückgabe? → Kundin
 
 ---
 
@@ -46,20 +85,25 @@ _Schreibe die Sätze nach den Rohnotizen oder zum Schluss, erst dann weißt du, 
 
 > Schreib links, was passiert, ohne Namen und Rollen. Schreib rechts, wer es macht. Nutze deine Rohnotizen. **Links zuerst.**
 
-| Prozess-Ebene: Was passiert | Workflow-Ebene: Wer macht was wie |
-| --------------------------- | --------------------------------- |
-| 1. **Start:**               | 1. **Trigger:** … _(Familie: …)_  |
-|                             |                                   |
-|                             |                                   |
-| x. **Ende:**                |                                   |
-|                             |                                   |
+| Prozess-Ebene: Was passiert                               | Workflow-Ebene: Wer macht was wie                                                                                         |
+| --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| 1. **Start:**  Rückgaberformular im Schop                 | 1. **Trigger:** Kundin füllt das Formular aus und klick auf Absenden _(Familie: jemand stößt an)_                         |
+| 2. Rückgabe wird geprüft (Grund, Frist)                   | 2. Kundenservice liest die Rückgabe in der Liste im Shopsystem und prüft den Grund                                        |
+| 3. Bei abgelaufener Frist: Entscheid über Kulanz          | 3. Kundenservice sucht die Bestellung und prüft das Lieferdatum (höchstens 30 Tage)                                       |
+| 4. Rücksende-Etikett wird erstellt und verschickt         | 4. Frist abgelaufen: Kundenservice fragt die Inhaberin `← Übergabe`                                                       |
+| 5. Paket wird zurückgeschickt und geprüft                 | 5. Inhaberin liest den Grund, prüft, ob die Kundin schon öfter bestellt hat, und entscheidet über Kulanz                  |
+| 6. **Ende:**  Geld wird erstattet oder Rückgabe abgelehnt | 6. Kulanz Nein: Inhaberin schreibt dem Kundenservice einen Satz, warum. Kundenservice schreibt es der Kundin `← Übergabe` |
+|                                                           | 7. Frist ok: Kundenservice erstellt beim Paketdienst ein Etikett und schickt es der Kundin per Mail `← Übergabe`          |
+|                                                           | 8. Kundin klebt das Etikett aufs Paket und bringt es zur Post `← Übergabe`                                                |
+|                                                           | 9. Lager packt aus, prüft, räumt ins Regal und bucht im Shopsystem als eingegangen `← Übergabe`                           |
+|                                                           | 10. Kundenservice klickt im Shopsystem auf Erstatten und schreibt der Kundin                                              |
 
 _Schreib beim Trigger die Familie dazu: etwas kommt an · die Uhr · jemand stößt an._
 _Wechselt in einer Zeile rechts die Arbeit den Besitzer (eine andere Rolle macht weiter), markier sie mit `← Übergabe`._
 
 | Prozess-Ebene | Workflow-Ebene | Differenz    |
 | ------------- | -------------- | ------------ |
-| `_` Schritte  | `_` Schritte   | `_` Schritte |
+| `6` Schritte  | `10` Schritte  | `4` Schritte |
 
 ---
 
@@ -67,20 +111,21 @@ _Wechselt in einer Zeile rechts die Arbeit den Besitzer (eine andere Rolle macht
 
 > Hier stehen nur die Fragen, die du an der Tabelle nicht ablesen kannst.
 
-| Frage                                                                                                                                                                    | Antwort | Quelle / Annahme |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------- | ---------------- |
-| **Ergebnisarten:** Wie viele verschiedene Ausgänge gibt es, inkl. Nein-Wege und Übergaben an einen anderen Ablauf?                                                       |         |                  |
-| **Freitext:** Wo muss ein Mensch Text lesen oder schreiben?                                                                                                              |         |                  |
-| **System:** Welches System ist beteiligt? Hat es eine Schnittstelle (API), bekommst du Zugang, und darfst du dort testen?                                                |         |                  |
-| **Beteiligte:** Wer setzt die Regeln und darf sie ändern (Owner)? Wer bekommt das Ergebnis (Receiver)? Wer liefert den Input (Supplier)? Eine Person kann mehreres sein. |         |                  |
-| **Daten:** Welche Daten und Dokumente laufen durch den Prozess (Formularfelder, Belege, Nummern)? Wo entstehen sie, wer braucht sie?                                     |         |                  |
+| Frage                                                                                                                                                                    | Antwort                                                                                                                                                                                                                                                                                                                                                                                                                                    | Quelle / Annahme                                     |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------- |
+| **Ergebnisarten:** Wie viele verschiedene Ausgänge gibt es, inkl. Nein-Wege und Übergaben an einen anderen Ablauf?                                                       | Vier sichere: erstattet · abgelehnt nach Kulanz Nein (Nein-Weg) · Reklamation, geht an die Inhaberin (Übergabe an einen anderen Ablauf) · von Hand geschlossen, weil kein Paket kam. Dazu zwei unklare: Kulanz Ja, wie es weitergeht, sagt niemand · Ware benutzt oder beschädigt, was danach passiert, weiss niemand                                                                                                                      | G1, G2, G3, G4                                       |
+| **Freitext:** Wo muss ein Mensch Text lesen oder schreiben?                                                                                                              | Grund der Rückgabe: Kundin schreibt, Service und Inhaberin lesen · Nachfrage bei falscher Bestellnummer: Service schreibt · Mail an die Kundin nach der Erstattung: Service schreibt · Begründung bei Kulanz Nein: Inhaberin schreibt einen Satz an den Service, Service schreibt der Kundin                                                                                                                                               | G1, G2, G4                                           |
+| **System:** Welches System ist beteiligt? Hat es eine Schnittstelle (API), bekommst du Zugang, und darfst du dort testen?                                                | Shopsystem: Rückgabe-Formular, Liste der Rückgaben, Bestellungen, Buchung „eingegangen“, Erstatten · Paketdienst: Etikett erstellen · Mail: Etikett an die Kundin. API, Zugang, Testumgebung: bei allen unklar                                                                                                                                                                                                                             | G1, G2, G3 · API, Zugang, Testumgebung nicht gefragt |
+| **Beteiligte:** Wer setzt die Regeln und darf sie ändern (Owner)? Wer bekommt das Ergebnis (Receiver)? Wer liefert den Input (Supplier)? Eine Person kann mehreres sein. | Owner: Inhaberin („Kulanz entscheide nur ich“; wer die 30-Tage-Regel festgelegt hat, ist nicht gesagt) · Receiver: Kundin (Geld oder Ablehnung) · Supplier: Kundin (Formular und Paket) · Weiterer Beteiligter: Freelancer, betreut den Shop                                                                                                                                                                                               | G4 · Owner der 30-Tage-Regel: Annahme Inhaberin      |
+| **Daten:** Welche Daten und Dokumente laufen durch den Prozess (Formularfelder, Belege, Nummern)? Wo entstehen sie, wer braucht sie?                                     | Formular mit Bestellnummer, Artikel, Grund: entsteht bei der Kundin, braucht der Service · Bestellung mit Liefer- und Bestelldatum: liegt im Shopsystem, braucht der Service für die Frist · Bestellhistorie der Kundin: braucht die Inhaberin für Kulanz · Etikett: entsteht beim Paketdienst, braucht die Kundin · Buchung „eingegangen“: entsteht im Lager, braucht der Service zum Erstatten · Wohin das Geld zurückgeht: nicht gesagt | G1, G2, G3, G4 · Zahlungsweg nicht gefragt           |
 
 **Fehlerpfade**
 
-| Fehler   | was fehlt oder geht schief | was passiert dann | aus Gespräch |
-| -------- | -------------------------- | ----------------- | ------------ |
-| Fehler 1 |                            |                   |              |
-| Fehler 2 |                            |                   |              |
+| Fehler   | was fehlt oder geht schief                 | was passiert dann                                                                                                                                     | aus Gespräch |
+| -------- | ------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
+| Fehler 1 | Bestellnummer passt zu keiner Bestellung   | Service schreibt nach, die Rückgabe wartet auf Antwort. Nach der Antwort wird neu geprüft (Schleife). Wer nachfasst, wenn keine Antwort kommt: unklar | G1, G2       |
+| Fehler 2 | Etikett wird nie benutzt, kein Paket kommt | Rückgabe bleibt offen. Service geht freitags die Liste durch und schliesst „irgendwann“ von Hand, ohne Regel                                          | G2           |
+| Fehler 3 | Ware kommt benutzt oder beschädigt zurück  | Lager legt sie zur Seite und sagt dem Service Bescheid. Was danach passiert: unklar                                                                   | G3           |
 
 _Nein-Weg und Fehlerpfad sind nicht dasselbe. Eine Ablehnung ist ein vorgesehenes Ergebnis. Ein Fehlerpfad entsteht, wenn etwas schiefgeht._
 
@@ -90,9 +135,11 @@ _Nein-Weg und Fehlerpfad sind nicht dasselbe. Eine Ablehnung ist ein vorgesehene
 
 **Basiszahlen**
 
-| Rolle | Durchläufe / Monat | Minuten je Durchlauf | Herkunft (gesagt / geschätzt / gerechnet) | automatisierbar % |
-| ----- | ------------------ | -------------------- | ----------------------------------------- | ----------------- |
-|       |                    |                      |                                           |                   |
+| Rolle                            | Durchläufe / Monat | Minuten je Durchlauf | Herkunft (gesagt / geschätzt / gerechnet)      | automatisierbar % |
+| -------------------------------- | ------------------ | -------------------- | ---------------------------------------------- | ----------------- |
+| Service: Anmeldung prüfen        | 80 / Montag        | 5 Minuten            | G2 Zeit und Menge gesagt                       | 80% (geschätzt) Bestellung suchen, Frist prüfen, Etikett erstellen, Mail schicken laufen ohne Menschen. Grund lesen (Reklamation erkennen) bleibt beim Menschen.   |
+| Service: Rückfrage Bestellnummer | 8 / Montat         | 5 Minuten            | G2 Menge gerechnet "jeder zehnte", Zeit gesagt | 50% (geschätzt) Nachfrage an die Kundin lässt sich als Standardtext verschicken. Antwort lesen und neu zuordnen bleibt beim Menschen.   |
+| |||||
 
 _Urteile zählen 0 %. Rückfragen und Sonderwege rechnest du als eigene Zeile, mit eigenem Anteil._
 _automatisierbar %: Welcher Anteil der Minuten könnte ohne Menschen laufen? Schätz und schreib eine kurze Begründung dazu, oder nimm die Kursvorgabe._
