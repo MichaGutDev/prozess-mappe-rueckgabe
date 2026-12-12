@@ -154,16 +154,16 @@ _Gleich die Mengen zwischen den Rollen ab: Passt, was bei der einen Rolle reinge
 **Rechnung**
 
 ```
-manuell      = 80 × 12 × 5 ÷ 60      = 80 h   (Anmeldung)
-             +  8 × 12 × 5 ÷ 60      =  8 h   (Rückfrage)
-             + 10 × 12 × 2,5 ÷ 60    =  5 h   (Kulanz)
-             + 65 × 12 × 4 ÷ 60      = 52 h   (Lager)
-             + 65 × 12 × 2 ÷ 60      = 26 h   (Erstatten)
+manuell      = 80 × 12 × 5 ÷ 60      = 80 h   (Anmeldung: 80 und 5 min aus G2)
+             +  8 × 12 × 5 ÷ 60      =  8 h   (Rückfrage: 8 gerechnet aus G2, 5 min aus G2)
+             + 10 × 12 × 2,5 ÷ 60    =  5 h   (Kulanz: 10 und 2,5 min aus G4)
+             + 65 × 12 × 4 ÷ 60      = 52 h   (Lager: 65 und 4 min aus G3)
+             + 65 × 12 × 2 ÷ 60      = 26 h   (Erstatten: 65 aus G3, 2 min aus G2)
                                      = 171 h/Jahr
-einsparbar   = 80 × 80 % + 8 × 50 % + 26 × 100 %  =  94 h/Jahr
-Jahr 1       = 94 − 60 − 20                       = +14 h
-ab Jahr 2    = 94 − 20                            = +74 h/Jahr
-Amortisation = 60 ÷ (74 ÷ 12)                     ≈  10 Monate
+einsparbar   = 80 × 80 % + 8 × 50 % + 26 × 100 %  =  94 h/Jahr  (Anteile geschätzt, siehe Basiszahlen)
+Jahr 1       = 94 − 60 − 20                       = +14 h       (Bau 60 h, Wartung 20 h aus G4)
+ab Jahr 2    = 94 − 20                            = +74 h/Jahr  (Wartung aus G4)
+Amortisation = 60 ÷ (74 ÷ 12)                     ≈  10 Monate  (Bau aus G4)
 ```
 
 _Lager (52 h) und Kulanz (5 h) stehen in „manuell“, zählen aber nicht als Ersparnis: Dort ist Handarbeit oder ein Urteil._
