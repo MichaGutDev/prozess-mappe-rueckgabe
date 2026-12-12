@@ -135,27 +135,41 @@ _Nein-Weg und Fehlerpfad sind nicht dasselbe. Eine Ablehnung ist ein vorgesehene
 
 **Basiszahlen**
 
-| Rolle                            | Durchläufe / Monat | Minuten je Durchlauf | Herkunft (gesagt / geschätzt / gerechnet)      | automatisierbar % |
-| -------------------------------- | ------------------ | -------------------- | ---------------------------------------------- | ----------------- |
-| Service: Anmeldung prüfen        | 80 / Montag        | 5 Minuten            | G2 Zeit und Menge gesagt                       | 80% (geschätzt) Bestellung suchen, Frist prüfen, Etikett erstellen, Mail schicken laufen ohne Menschen. Grund lesen (Reklamation erkennen) bleibt beim Menschen.   |
-| Service: Rückfrage Bestellnummer | 8 / Montat         | 5 Minuten            | G2 Menge gerechnet "jeder zehnte", Zeit gesagt | 50% (geschätzt) Nachfrage an die Kundin lässt sich als Standardtext verschicken. Antwort lesen und neu zuordnen bleibt beim Menschen.   |
-| |||||
+| Rolle                            | Durchläufe / Monat | Minuten je Durchlauf | Herkunft (gesagt / geschätzt / gerechnet)                              | automatisierbar %                                                                                                                                                  |
+| -------------------------------- | ------------------ | -------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Service: Anmeldung prüfen        | 80 / Monat         | 5 Minuten            | G2 Zeit und Menge gesagt                                               | 80% ((geschätzt) Bestellung suchen, Frist prüfen, Etikett erstellen, Mail schicken laufen ohne Menschen. Grund lesen (Reklamation erkennen) bleibt beim Menschen.) |
+| Service: Rückfrage Bestellnummer | 8 / Monat          | 5 Minuten            | G2 Menge gerechnet 80 x "jeder zehnte" (G2), Zeit gesagt (G2)          | 50% ((geschätzt) Nachfrage an die Kundin lässt sich als Standardtext verschicken. Antwort lesen und neu zuordnen bleibt beim Menschen.)                            |
+| Inhaberin: Kulanz                | 10 / Monat         | 2.5 Minuten          | G4 Menge geschätzt (G4), Zeit gesagt 2 -3 Minuten Mitte gerechnet (G4) | 0% (Urteil)                                                                                                                                                        |
+| Lager: Paket prüfen              | 65 / Monat         | 4 Minuten            | G3 Menge 60 bis 70 gesagt (G3), 65 gerechnet als Mitte, Zeit gesagt    | 0% (Auspacken, prüfen, einräumen ist Handarbeit. Nur die Buchung startet danach die Automatisierung.)                                                              |
+| Service: Erstatten               | 65 / Monat         | 2 Minuten            | G2 Menge gerechnet so viele wie Pakete im Lager (G3), Zeit gesagt (G2) | 100% ((geschätzt) Folgt direkt auf die Buchung „eingegangen“, kein Urteil nötig. Mail an die Kundin als Standardtext.)                                             |
+| Kundin:                          | -                  | -                    | nicht erhoben                                                          |                                                                                                                                                                    |
+
 
 _Urteile zählen 0 %. Rückfragen und Sonderwege rechnest du als eigene Zeile, mit eigenem Anteil._
 _automatisierbar %: Welcher Anteil der Minuten könnte ohne Menschen laufen? Schätz und schreib eine kurze Begründung dazu, oder nimm die Kursvorgabe._
 _Gleich die Mengen zwischen den Rollen ab: Passt, was bei der einen Rolle reingeht, zu dem, was bei der nächsten ankommt?_
 
-**Bau / Wartung:** Bau `_` h einmalig · Wartung `_` h jedes Jahr _(Kursvorgabe oder eigene Schätzung mit Begründung)_
+**Bau / Wartung:** Bau `60` h einmalig · Wartung `20` h jedes Jahr _(Schätzung des Freelancers, aus G4)_
 
 **Rechnung**
 
 ```
-manuell      = Summe (Durchläufe/Monat × 12 × Minuten ÷ 60)  = ___ h/Jahr
-einsparbar   = Summe (manuell je Rolle × automatisierbar %)  = ___ h/Jahr
-Jahr 1       = einsparbar − Bau − Wartung                    = ___ h
-ab Jahr 2    = einsparbar − Wartung                          = ___ h/Jahr
-Amortisation = Bau ÷ ((einsparbar − Wartung) ÷ 12)           = ___ Monate
+manuell      = 80 × 12 × 5 ÷ 60      = 80 h   (Anmeldung)
+             +  8 × 12 × 5 ÷ 60      =  8 h   (Rückfrage)
+             + 10 × 12 × 2,5 ÷ 60    =  5 h   (Kulanz)
+             + 65 × 12 × 4 ÷ 60      = 52 h   (Lager)
+             + 65 × 12 × 2 ÷ 60      = 26 h   (Erstatten)
+                                     = 171 h/Jahr
+einsparbar   = 80 × 80 % + 8 × 50 % + 26 × 100 %  =  94 h/Jahr
+Jahr 1       = 94 − 60 − 20                       = +14 h
+ab Jahr 2    = 94 − 20                            = +74 h/Jahr
+Amortisation = 60 ÷ (74 ÷ 12)                     ≈  10 Monate
 ```
+
+_Lager (52 h) und Kulanz (5 h) stehen in „manuell“, zählen aber nicht als Ersparnis: Dort ist Handarbeit oder ein Urteil._
+
+_Nicht mitgerechnet: „im Januar mehr“, weil keine Zahl genannt wurde. Die Ersparnis ist also eher etwas höher._
+
 
 **Die drei Regeln**
 
@@ -163,15 +177,15 @@ _Alle drei Fragen sind so gestellt, dass „Ja" für die Automatisierung spricht
 
 | Regel      | Frage                                                                   | bei diesem Fall |
 | ---------- | ----------------------------------------------------------------------- | --------------- |
-| 1. Aufwand | Rechnet sich der Bau? (siehe Rechnung)                                  |                 |
-| 2. Reife   | Läuft der Prozess oft und immer gleich?                                 |                 |
-| 3. Risiko  | Ist der Ablauf vollständig bekannt, mit allen Zweigen und Fehlerpfaden? |                 |
+| 1. Aufwand | Rechnet sich der Bau? (siehe Rechnung)                                  | Ja: Jahr 1 +14 h, ab Jahr 2 +74 h/Jahr, Amortisation nach etwa 10 Monaten                |
+| 2. Reife   | Läuft der Prozess oft und immer gleich?                                 | Ja: etwa 80 Anmeldungen und 65 Erstattungen im Monat, immer dieselben Prüfschritte und eine feste 30-Tage-Grenze. Nur die Kulanz schwankt, weil die Inhaberin im Einzelfall entscheidet.                |
+| 3. Risiko  | Ist der Ablauf vollständig bekannt, mit allen Zweigen und Fehlerpfaden? | Nein: Unklar ist, was nach Kulanz Ja passiert, was mit beschädigter Ware geschieht, wer bei fehlender Antwort nachfasst und wann offene Rückgaben geschlossen werden. Ob die 30 Tage ab Lieferung oder ab Bestellung zählen, ist widersprüchlich. Ob Shopsystem und Paketdienst eine Schnittstelle haben, ist unklar.                |
 
-**Was beim Menschen bleibt:** Entscheidung · Kommunikation · Follow-up · Eskalation · Wartung
+**Was beim Menschen bleibt:** Entscheidung: Reklamation erkennen (Service liest den Grund), Kulanz (Inhaberin) · Kommunikation: Begründung bei Ablehnung, Antworten der Kundin bei falscher Bestellnummer lesen · Follow-up: nachfassen, wenn keine Antwort kommt · Eskalation: beschädigte oder benutzte Ware, offene Rückgaben schliessen · Handarbeit: Paket prüfen und einräumen (Lager) · Wartung: 20 h im Jahr (Freelancer)
 
-- **Urteil:** Lohnt sich / Lohnt sich nicht / Lohnt sich nur, wenn …
-
-- **Bus-Faktor:** Wer übernimmt, wenn diese Person morgen ausfällt?
+- **Urteil:** Lohnt sich nur, wenn der Fristbeginn geklärt ist, Shopsystem und Paketdienst eine Schnittstelle haben und die offenen Fälle (Kulanz Ja, beschädigte Ware) geregelt sind. Die Rechnung ist im ersten Jahr knapp positiv (+14 h) und ab dem zweiten Jahr deutlich (+74 h), aber von den 94 gesparten Stunden gehen jedes Jahr 20 für die Wartung weg.
+  
+- **Bus-Faktor:** Service: Rückgaben macht nur eine Person, bei Urlaub „bleiben sie liegen“, obwohl zwei im Service arbeiten. Kulanz entscheidet nur die Inhaberin, eine Vertretung wurde nicht gefragt. Vertretung im Lager: nicht gefragt.
 
 ---
 
