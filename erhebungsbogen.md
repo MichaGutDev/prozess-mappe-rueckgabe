@@ -87,7 +87,7 @@ _Schreibe die Sätze nach den Rohnotizen oder zum Schluss, erst dann weißt du, 
 
 | Prozess-Ebene: Was passiert                               | Workflow-Ebene: Wer macht was wie                                                                                         |
 | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| 1. **Start:**  Rückgaberformular im Schop                 | 1. **Trigger:** Kundin füllt das Formular aus und klick auf Absenden _(Familie: jemand stößt an)_                         |
+| 1. **Start:** Rückgabe wird angemeldet                    | 1. **Trigger:** Kundin füllt das Formular aus und klickt auf Absenden _(Familie: jemand stößt an)_                         |
 | 2. Rückgabe wird geprüft (Grund, Frist)                   | 2. Kundenservice liest die Rückgabe in der Liste im Shopsystem und prüft den Grund                                        |
 | 3. Bei abgelaufener Frist: Entscheid über Kulanz          | 3. Kundenservice sucht die Bestellung und prüft das Lieferdatum (höchstens 30 Tage)                                       |
 | 4. Rücksende-Etikett wird erstellt und verschickt         | 4. Frist abgelaufen: Kundenservice fragt die Inhaberin `← Übergabe`                                                       |
