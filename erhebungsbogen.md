@@ -87,7 +87,7 @@ _Schreibe die Sätze nach den Rohnotizen oder zum Schluss, erst dann weißt du, 
 
 | Prozess-Ebene: Was passiert                               | Workflow-Ebene: Wer macht was wie                                                                                         |
 | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| 1. **Start:** Rückgabe wird angemeldet                    | 1. **Trigger:** Kundin füllt das Formular aus und klickt auf Absenden _(Familie: jemand stößt an)_                         |
+| 1. **Start:** Rückgabe wird angemeldet                    | 1. **Trigger:** Kundin füllt das Formular aus und klickt auf Absenden _(Familie: jemand stößt an)_                        |
 | 2. Rückgabe wird geprüft (Grund, Frist)                   | 2. Kundenservice liest die Rückgabe in der Liste im Shopsystem und prüft den Grund                                        |
 | 3. Bei abgelaufener Frist: Entscheid über Kulanz          | 3. Kundenservice sucht die Bestellung und prüft das Lieferdatum (höchstens 30 Tage)                                       |
 | 4. Rücksende-Etikett wird erstellt und verschickt         | 4. Frist abgelaufen: Kundenservice fragt die Inhaberin `← Übergabe`                                                       |
@@ -166,20 +166,20 @@ ab Jahr 2    = 94 − 20                            = +74 h/Jahr  (Wartung aus G
 Amortisation = 60 ÷ (74 ÷ 12)                     ≈  10 Monate  (Bau aus G4)
 ```
 
-_Lager (52 h) und Kulanz (5 h) stehen in „manuell“, zählen aber nicht als Ersparnis: Dort ist Handarbeit oder ein Urteil._
+Lager (52 h) und Kulanz (5 h) stehen in „manuell“, zählen aber nicht als Ersparnis: Dort ist Handarbeit oder ein Urteil.
 
-_Nicht mitgerechnet: „im Januar mehr“, weil keine Zahl genannt wurde. Die Ersparnis ist also eher etwas höher._
+Nicht mitgerechnet: „im Januar mehr“, weil keine Zahl genannt wurde. Die Ersparnis ist also eher etwas höher.
 
 
 **Die drei Regeln**
 
 _Alle drei Fragen sind so gestellt, dass „Ja" für die Automatisierung spricht und „Nein" dagegen._
 
-| Regel      | Frage                                                                   | bei diesem Fall |
-| ---------- | ----------------------------------------------------------------------- | --------------- |
-| 1. Aufwand | Rechnet sich der Bau? (siehe Rechnung)                                  | Ja: Jahr 1 +14 h, ab Jahr 2 +74 h/Jahr, Amortisation nach etwa 10 Monaten                |
-| 2. Reife   | Läuft der Prozess oft und immer gleich?                                 | Ja: etwa 80 Anmeldungen und 65 Erstattungen im Monat, immer dieselben Prüfschritte und eine feste 30-Tage-Grenze. Nur die Kulanz schwankt, weil die Inhaberin im Einzelfall entscheidet.                |
-| 3. Risiko  | Ist der Ablauf vollständig bekannt, mit allen Zweigen und Fehlerpfaden? | Nein: Unklar ist, was nach Kulanz Ja passiert, was mit beschädigter Ware geschieht, wer bei fehlender Antwort nachfasst und wann offene Rückgaben geschlossen werden. Ob die 30 Tage ab Lieferung oder ab Bestellung zählen, ist widersprüchlich. Ob Shopsystem und Paketdienst eine Schnittstelle haben, ist unklar.                |
+| Regel      | Frage                                                                   | bei diesem Fall                                                                                                                                                                                                                                                                                                       |
+| ---------- | ----------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. Aufwand | Rechnet sich der Bau? (siehe Rechnung)                                  | Ja: Jahr 1 +14 h, ab Jahr 2 +74 h/Jahr, Amortisation nach etwa 10 Monaten                                                                                                                                                                                                                                             |
+| 2. Reife   | Läuft der Prozess oft und immer gleich?                                 | Ja: etwa 80 Anmeldungen und 65 Erstattungen im Monat, immer dieselben Prüfschritte und eine feste 30-Tage-Grenze. Nur die Kulanz schwankt, weil die Inhaberin im Einzelfall entscheidet.                                                                                                                              |
+| 3. Risiko  | Ist der Ablauf vollständig bekannt, mit allen Zweigen und Fehlerpfaden? | Nein: Unklar ist, was nach Kulanz Ja passiert, was mit beschädigter Ware geschieht, wer bei fehlender Antwort nachfasst und wann offene Rückgaben geschlossen werden. Ob die 30 Tage ab Lieferung oder ab Bestellung zählen, ist widersprüchlich. Ob Shopsystem und Paketdienst eine Schnittstelle haben, ist unklar. |
 
 **Was beim Menschen bleibt:** Entscheidung: Reklamation erkennen (Service liest den Grund), Kulanz (Inhaberin) · Kommunikation: Begründung bei Ablehnung, Antworten der Kundin bei falscher Bestellnummer lesen · Follow-up: nachfassen, wenn keine Antwort kommt · Eskalation: beschädigte oder benutzte Ware, offene Rückgaben schliessen · Handarbeit: Paket prüfen und einräumen (Lager) · Wartung: 20 h im Jahr (Freelancer)
 
@@ -197,7 +197,7 @@ _In echten Projekten zeichnest du nur, was du brauchst, meist reicht die Swimlan
 
 ![Flussdiagramm](flussdiagramm.png)
 
- **Swimlane**
+**Swimlane**
 
 ![Swimlane mit System-Bahn](swimlane.png)
 
@@ -207,14 +207,14 @@ _In echten Projekten zeichnest du nur, was du brauchst, meist reicht die Swimlan
 
 **Rollen und Bahnen**
 
-- **Rollen:** mit Bahn: … · ohne Bahn: … _(jede Rolle aus den Gesprächen und jeder weitere Beteiligte, auch wer nicht befragt wurde)_
+- **Rollen:** mit Bahn: Kundin (G1) · Kundenservice (G2) · Lager (G3) · Inhaberin (G4) · Shopsystem (System-Bahn) · ohne Bahn: Paketdienst (erstellt das Etikett, transportiert das Paket) · Freelancer (betreut den Shop) · zweite Person im Service (macht keine Rückgaben)
 
 _Ein Diagramm zeigt, was drin ist, nicht, was fehlt. Diese Zeile zeigt, ob jemand vergessen wurde._
 
 **Hinweise zu den Diagrammen**
 
-- **Mensch-Schritte markiert mit:** … · **welche:** … _(Mensch-Schritt heißt: Dieser Schritt bleibt auch nach der Automatisierung beim Menschen. Das zeigt keine Bahn, nur die Markierung.)_
-- **Wo die Fehlerpfade abgehen:** Fehler 1 … · Fehler 2 … _(Lernnachweis: hilft uns beim Bewerten der Screenshots)_
+- **Mensch-Schritte markiert mit:** 👤 · **welche:** Grund lesen (Reklamation erkennen) · Über Kulanz entscheiden · Paket prüfen und einräumen
+- **Wo die Fehlerpfade abgehen:** Fehler 1 geht im Flussdiagramm bei „Bestellnummer passt?“ (Nein) ab und führt über „Nachfragen, warten“ zurück zu „Bestellung suchen“ · Fehler 2 geht bei „Paket angekommen?“ (Nein) ab und endet in „Fall abgeschlossen“
 
 **Die sieben Primitive**
 
@@ -222,15 +222,15 @@ _Ein Diagramm zeigt, was drin ist, nicht, was fehlt. Diese Zeile zeigt, ob jeman
 
 _Zu jedem steht, in welchem Diagramm und an welcher Stelle er vorkommt, oder dass er fehlt. „Fehlt" ist eine zulässige Antwort._
 
-| Primitiv       | wo im Diagramm |
-| -------------- | -------------- |
-| Trigger        |                |
-| Schritt        |                |
-| Verzweigung    |                |
-| Schleife       |                |
-| Datenobjekt    |                |
-| Mensch-Schritt |                |
-| Fehlerpfad     |                |
+| Primitiv       | wo im Diagramm                                                                                                                      |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Trigger        | Flussdiagramm: Start „Rückgabe angemeldet“ · Swimlane: „Formular ausfüllen und absenden“ in der Bahn Kundin                         |
+| Schritt        | alle Kästen, z. B. „Bestellung suchen“, „Etikett erstellen und schicken“, „Betrag erstatten“                                        |
+| Verzweigung    | Flussdiagramm: Rauten „Ware kaputt angekommen?“, „Lieferdatum höchstens 30 Tage her?“, „Kulanz?“ · Entscheidungsbaum                |
+| Schleife       | Flussdiagramm: Fehler 1, „Nachfragen, warten“ führt zurück zu „Bestellung suchen“                                                   |
+| Datenobjekt    | Flussdiagramm: „Rückgabe-Formular“ an „Rückgabe angemeldet“, „Etikett“ an „Etikett erstellen und schicken“                          |
+| Mensch-Schritt | Flussdiagramm und Swimlane: 👤 an „Grund lesen“, „Über Kulanz entscheiden“, „Paket prüfen“ · Entscheidungsbaum: Entscheidung 1 und 3 |
+| Fehlerpfad     | Flussdiagramm: Fehler 1 nach „Bestellnummer passt?“, Fehler 2 nach „Paket angekommen?“                                              |
 
 **Standards: die vier Hauptfragen**
 
@@ -238,12 +238,12 @@ _Zu jedem steht, in welchem Diagramm und an welcher Stelle er vorkommt, oder das
 
 _Prüf bei jeder Frage, ob deine Mappe sie beantwortet. Schreib „beantwortet, Abschnitt …" oder „offen" mit kurzem Grund. „Offen" ist kein Fehler._
 
-| Methode  | Hauptfrage                                   | was gemeint ist                                                              | bei diesem Fall |
-| -------- | -------------------------------------------- | ---------------------------------------------------------------------------- | --------------- |
-| Swimlane | Wer macht was in welcher Reihenfolge?        | die Methode aus dem Kurs: eine Bahn je Rolle, eigene Zeichen, keine Norm     |                 |
-| BPMN     | Was passiert im Geschäftsprozess?            | dasselbe in genormten Zeichen. Zeichnest du mit eigenen Zeichen: meist offen |                 |
-| DMN      | Wie entscheiden wir innerhalb des Prozesses? | Entscheidungsbaum, Entscheidungen in Abschnitt 5                             |                 |
-| UML      | Wie ist das System gebaut?                   | der technische Aufbau der Automatisierung. Solange nichts gebaut ist: offen  |                 |
+| Methode  | Hauptfrage                                   | was gemeint ist                                                              | bei diesem Fall                                                                         |
+| -------- | -------------------------------------------- | ---------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| Swimlane | Wer macht was in welcher Reihenfolge?        | die Methode aus dem Kurs: eine Bahn je Rolle, eigene Zeichen, keine Norm     | beantwortet, Abschnitt 4 (Swimlane)                                                     |
+| BPMN     | Was passiert im Geschäftsprozess?            | dasselbe in genormten Zeichen. Zeichnest du mit eigenen Zeichen: meist offen | offen: Flussdiagramm und Swimlane zeigen den Ablauf, aber in eigenen Zeichen statt BPMN |
+| DMN      | Wie entscheiden wir innerhalb des Prozesses? | Entscheidungsbaum, Entscheidungen in Abschnitt 5                             | beantwortet, Abschnitt 4 (Entscheidungsbaum) und Abschnitt 5                            |
+| UML      | Wie ist das System gebaut?                   | der technische Aufbau der Automatisierung. Solange nichts gebaut ist: offen  | offen: Die Automatisierung ist noch nicht gebaut                                        |
 
 ---
 
