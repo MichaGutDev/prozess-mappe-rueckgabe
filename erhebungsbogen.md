@@ -193,7 +193,8 @@ _Alle drei Fragen sind so gestellt, dass „Ja" für die Automatisierung spricht
 
 _In echten Projekten zeichnest du nur, was du brauchst, meist reicht die Swimlane. In den Übungen sind oft mehrere Diagramme gefordert als weitere Übung._
 
-- Füge hier deine Diagramme als verlinkte Screenshots hinzu.
+**Flussdiagramm**
+ ![Flussdiagramm](flussdiagramm.png)
 
 **Rollen und Bahnen**
 
