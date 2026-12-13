@@ -196,6 +196,9 @@ _In echten Projekten zeichnest du nur, was du brauchst, meist reicht die Swimlan
 **Flussdiagramm**
  ![Flussdiagramm](flussdiagramm.png)
 
+ **Swimlane**
+ ![Swimlane mit System-Bahn](swimlane.png)
+
 **Rollen und Bahnen**
 
 - **Rollen:** mit Bahn: … · ohne Bahn: … _(jede Rolle aus den Gesprächen und jeder weitere Beteiligte, auch wer nicht befragt wurde)_
