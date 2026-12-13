@@ -249,25 +249,32 @@ _Prüf bei jeder Frage, ob deine Mappe sie beantwortet. Schreib „beantwortet, 
 
 ## 5 · Entscheidungen (Verzweigungen)
 
-- **Welche:** … _(jede Verzweigung, deren Antwort zu einer anderen Ergebnisart führt, als Frage mit allen möglichen Antworten, meist Ja/Nein, in der Reihenfolge des Ablaufs)_
-- **Wer entscheidet?** … _(Regel mit zwei Antworten → später If · Regel mit mehr Antworten → später Switch · Mensch → später Mensch-Schritt, nicht automatisierbar)_
-- **Hängen sie voneinander ab?** … _(Gibt es eine Entscheidung nur nach einer bestimmten Antwort auf eine andere? Beispiel: Den Manager fragt man nur, wenn der Betrag über der Grenze liegt.)_
+- **Welche:** Entscheidung 1: Ware kaputt angekommen? (ja / nein) · Entscheidung 2: Lieferdatum höchstens 30 Tage her? (ja / nein) · Entscheidung 3: Gibt die Inhaberin Kulanz? (ja / nein) 
+
+- **Wer entscheidet?** Entscheidung 1: Kundenservice → Mensch-Schritt, nicht automatisierbar · Entscheidung 2: Regel → If · Entscheidung 3: Inhaberin → Mensch-Schritt, nicht automatisierbar 
+  
+- **Hängen sie voneinander ab?** Ja. Entscheidung 2 gibt es nur, wenn Entscheidung 1 mit Nein beantwortet ist: Bei einer Reklamation endet der Ablauf nach Entscheidung 1. Entscheidung 3 gibt es nur, wenn Entscheidung 2 mit Nein beantwortet ist: Die Inhaberin fragt man nur, wenn die Frist abgelaufen ist.
 
 _Nicht hierher gehören Prüfungen, bei denen ein Nein in einen Fehlerpfad führt (z. B. „Ist die Quittung dabei?"). Die stehen in Abschnitt 2 unter Fehlerpfade. In n8n wird auch daraus ein If-Node. Der Unterschied liegt darin, wohin der Nein-Zweig führt: zu einem Ergebnis (Entscheidung) oder in eine Schleife, Nachfrage oder Fehlermeldung (Fehlerpfad)._
 _Probe: Jeder Ausgang deiner Entscheidungen landet bei einer Ergebnisart aus Abschnitt 2._
+
+_Hier: Entscheidung 1 Ja → Reklamation, Übergabe an anderen Ablauf · Entscheidung 2 Ja → erstattet · Entscheidung 3 Nein → abgelehnt mit Begründung · Entscheidung 3 Ja → unklar. Vier Ausgänge, vier Ergebnisarten. Fehler 1 und 2 stehen nicht hier, ihr Nein führt in einen Fehlerpfad._
 
 **Testfälle**
 
 _Jeder Pfad braucht mindestens einen Testfall, auch jeder Fehlerpfad. Grenzwerte kommen zusätzlich dazu._
 
-| Eingabe               | erwartetes Ergebnis |
-| --------------------- | ------------------- |
-| Normalfall …          |                     |
-| weitere Verzweigung … |                     |
-| Nein-Weg …            |                     |
-| Grenzwert …           |                     |
-| Fehler 1 …            |                     |
-| Fehler 2 …            |                     |
+| Eingabe                                                              | erwartetes Ergebnis                                         |
+| -------------------------------------------------------------------- | ----------------------------------------------------------- |
+| Normalfall: Grund „passt nicht“, geliefert vor 12 Tagen              | erstattet                                                   |
+| weitere Verzweigung: Grund „kaputt angekommen“                       | Reklamation, Übergabe an die Inhaberin, anderer Ablauf      |
+| Nein-Weg: geliefert vor 60 Tagen, Inhaberin lehnt ab                 | abgelehnt mit Begründung                                    |
+| Kulanz Ja: geliefert vor 35 Tagen, Inhaberin gibt Kulanz             | unklar, erst nach Rückfrage bei der Inhaberin festlegbar    |
+| Grenzwert: geliefert vor genau 30 Tagen                              | erstattet (die Regel sagt „höchstens 30 Tage“)              |
+| Grenzwert: geliefert vor 31 Tagen                                    | geht an die Inhaberin (Kulanz)                              |
+| Grenzwert Fristbeginn: bestellt vor 33 Tagen, geliefert vor 29 Tagen | unklar: nach G2 erstattet, nach G4 Kulanz. Widerspruch      |
+| Fehler 1: Bestellnummer passt zu keiner Bestellung                   | Nachfrage an die Kundin, Rückgabe wartet auf Antwort        |
+| Fehler 2: Etikett verschickt, kein Paket kommt                       | Rückgabe bleibt offen, wird irgendwann von Hand geschlossen |
 
 ---
 
