@@ -282,6 +282,21 @@ _Jeder Pfad braucht mindestens einen Testfall, auch jeder Fehlerpfad. Grenzwerte
 
 _Hier kommt hin, was unklar, widersprüchlich oder nicht gefragt ist, auch wenn du es oben schon als `unklar` oder `unbekannt` notiert hast. Diese Tabelle ist deine Liste für die nächsten Rückfragen. Wer jeweils die Antwort kennt, steht in der Spalte „Wen fragen?“._
 
-| Offene Frage / offener Punkt | Wo in der Mappe | Wen fragen? |
-| ---------------------------- | --------------- | ----------- |
-|                              |                 |             |
+| Offene Frage / offener Punkt                                                                     | Wo in der Mappe                                                                     | Wen fragen?              |
+| ------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------- | ------------------------ |
+| Ab wann zählen die 30 Tage? G2 sagt ab Lieferdatum, G4 ab Bestellung                             | Rohnotizen Nr. 7, 12, 29 · Abschnitt 3, Risiko · Abschnitt 5, Grenzwert Fristbeginn | Inhaberin                |
+| Was passiert nach Kulanz Ja? Wer erstellt das Etikett?                                           | Rohnotizen Nr. 34 · Abschnitt 2, Ergebnisarten · Flussdiagramm, Entscheidungsbaum   | Inhaberin, Kundenservice |
+| Was heisst „nicht viel zu spät“ bei der Kulanz? Gibt es eine Grenze?                             | Rohnotizen Nr. 30                                                                   | Inhaberin                |
+| Was passiert mit benutzter oder beschädigter Ware?                                               | Rohnotizen Nr. 26 · Abschnitt 2, Fehler 3                                           | Kundenservice, Inhaberin |
+| Wie oft kommt benutzte oder beschädigte Ware zurück?                                             | Rohnotizen Nr. 27                                                                   | Lager                    |
+| Wer fasst nach, wenn bei falscher Bestellnummer keine Antwort kommt?                             | Rohnotizen Nr. 14 · Abschnitt 2, Fehler 1                                           | Kundenservice            |
+| Wann werden offene Rückgaben ohne Paket geschlossen?                                             | Rohnotizen Nr. 19 · Abschnitt 2, Fehler 2                                           | Inhaberin                |
+| Wie viele Rückgaben kommen im Januar mehr?                                                       | Rohnotizen Nr. 15 · Abschnitt 3, Rechnung                                           | Kundenservice            |
+| Haben Shopsystem und Paketdienst eine Schnittstelle (API)? Gibt es Zugang und eine Testumgebung? | Abschnitt 2, System                                                                 | Freelancer               |
+| Wer hat die 30-Tage-Regel festgelegt und darf sie ändern?                                        | Abschnitt 2, Beteiligte                                                             | Inhaberin                |
+| Wohin geht das Geld bei der Erstattung zurück?                                                   | Abschnitt 2, Daten                                                                  | Kundenservice            |
+| Wie läuft eine Reklamation weiter?                                                               | Rohnotizen Nr. 37 · Abschnitt 2, Ergebnisarten                                      | Inhaberin                |
+| Könnte die zweite Person im Service die Rückgaben vertreten?                                     | Rohnotizen Nr. 20 · Abschnitt 3, Bus-Faktor                                         | Kundenservice, Inhaberin |
+| Wer vertritt das Lager?                                                                          | Rohnotizen Nr. 38 · Abschnitt 3, Bus-Faktor                                         | Lager                    |
+| Wer entscheidet über Kulanz, wenn die Inhaberin fehlt?                                           | Rohnotizen Nr. 39 · Abschnitt 3, Bus-Faktor                                         | Inhaberin                |
+| Wie lange braucht die Kundin für eine Rückgabe? (für die Rechnung nicht nötig)                   | Rohnotizen Nr. 40 · Abschnitt 3, Basiszahlen                                        | Kundin                   |
