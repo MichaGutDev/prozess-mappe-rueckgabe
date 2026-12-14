@@ -11,13 +11,13 @@ Spring nicht zurück und „verbessere" die Notizen. Fehler und Lücken gehören
 
 ---
 
-**Fall:** `Die Rückfrage im Online-Shop(Gespräch G1 = Kundin - G2 = Kundenservice - G3 = Das Lager - G4 = Die Inhaberin )`
+**Fall:** `Rückgabe im Online-Shop (Kursfall · Gespräch G1 = Kundin · G2 = Kundenservice · G3 = Lager · G4 = Inhaberin)`
 
 **Der Fall in 3–5 Sätzen**
 
 _Schreibe die Sätze nach den Rohnotizen oder zum Schluss, erst dann weißt du, was wichtig ist. Es ist der Verständnistest für dich und die Einleitung für alle, die die Mappe nicht kennen._
 
-- ...
+- Kundinnen melden eine Rückgabe über ein Formular im Shop an. Der Kundenservice prüft den Grund und die Frist von 30 Tagen und schickt bei eingehaltener Frist ein Etikett. Ist die Frist abgelaufen, entscheidet die Inhaberin über Kulanz, kaputt angekommene Ware geht als Reklamation einen anderen Weg. Das Lager prüft das zurückgeschickte Paket und bucht es ein, danach erstattet der Kundenservice den Betrag. Passt die Bestellnummer nicht oder kommt nie ein Paket, bleibt die Rückgabe liegen, und ab wann die 30 Tage zählen, ist widersprüchlich.
 
 ---
 
